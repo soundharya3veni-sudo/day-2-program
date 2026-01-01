@@ -1,0 +1,102 @@
+Topic: Operators in C (Basic Level – No Bitwise)
+Arithmetic Operators
+
+1. Print the sum of two integers using +.
+Output: 10
+
+2. Print the difference of two integers using -.
+Output: 5
+
+3. Print the product of two integers using *.
+Output: 20
+
+4. Print the quotient of two integers using /.
+Output: 4
+
+5. Print the remainder using %.
+Output: 1
+
+Increment / Decrement Operators
+
+6. Declare an integer and apply pre-increment.
+Output: 6
+
+7. Declare an integer and apply post-increment, then print.
+Output: 5
+
+8. Declare an integer and apply pre-decrement.
+Output: 9
+
+9. Declare an integer and apply post-decrement, then print.
+Output: 10
+
+10. Increment a variable twice and print the result.
+Output: 7
+
+Relational Operators
+
+11. Compare two integers using >.
+Output: 1
+
+12. Compare two integers using <.
+Output: 0
+
+13. Compare two integers using ==.
+Output: 1
+
+14. Compare two integers using !=.
+Output: 0
+
+15. Compare two integers using >=.
+Output: 1
+
+16. Compare two integers using <=.
+Output: 1
+
+Logical Operators
+
+17. Use logical AND (&&) on two non-zero values.
+Output: 1
+
+18. Use logical OR (||) on two values.
+Output: 1
+
+19. Apply logical NOT (!) on a zero value.
+Output: 1
+
+20. Apply logical NOT (!) on a non-zero value.
+Output: 0
+
+Assignment Operators
+
+21. Assign a value to a variable and print it.
+Output: 10
+
+22. Use += operator and print the result.
+Output: 15
+
+23. Use -= operator and print the result.
+Output: 5
+
+24. Use *= operator and print the result.
+Output: 20
+
+25. Use /= operator and print the result.
+Output: 4
+
+26. Use %= operator and print the result.
+Output: 1
+
+Mixed Simple Operator Use
+
+27. Add two numbers, then increment the result.
+Output: 11
+
+28. Subtract two numbers, then decrement the result.
+Output: 4
+
+29. Compare two equal numbers using ==.
+Output: 1
+
+30. Compare two different numbers using !=.
+Output: 1
